@@ -2,7 +2,6 @@
 
 Painel interativo em Python que explora quanto custa o seguro saúde nos Estados Unidos e o que mais pesa nesse valor. Os filtros da barra lateral (idade, IMC, fumante, sexo, região e número de filhos) atualizam na hora os indicadores, os gráficos e até a manchete do topo.
 
-![Painel de custos de seguro saúde](screenshot.png)
 
 ## Principais descobertas
 
