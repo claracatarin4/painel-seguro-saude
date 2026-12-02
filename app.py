@@ -18,7 +18,12 @@ import streamlit as st
 
 st.set_page_config(page_title="Custos de seguro saúde", layout="wide")
 
-CAMINHO_CSV = Path(__file__).parent / "dados" / "insurance.csv"
+# Procura o CSV na pasta "dados/" ou, se não estiver lá, ao lado do app.py
+PASTA = Path(__file__).parent
+CAMINHO_CSV = next(
+    (c for c in [PASTA / "dados" / "insurance.csv", PASTA / "insurance.csv"] if c.exists()),
+    PASTA / "insurance.csv",
+)
 
 # ---------------------------------------------------------------------------
 # Paleta: só duas cores com significado (fumante x não fumante) + tons neutros

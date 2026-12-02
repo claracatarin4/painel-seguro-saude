@@ -1,0 +1,18 @@
+# Visual do painel: paleta de jornal, fontes editoriais, sem enfeites.
+[theme]
+base = "light"
+primaryColor = "#B4532A"
+backgroundColor = "#FAF8F4"
+secondaryBackgroundColor = "#F1EDE5"
+textColor = "#1E1E1C"
+borderColor = "#DDD7CC"
+baseRadius = "2px"
+showSidebarBorder = true
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+headingFont = "Source Serif 4:https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap"
+
+[client]
+toolbarMode = "minimal"   # esconde o botão "Deploy"
+
+[browser]
+gatherUsageStats = false

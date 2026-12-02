@@ -39,7 +39,6 @@ painel-seguro-saude/
 ├── app.py                  # código do painel, comentado
 ├── insurance.csv           # dataset
 ├── requirements.txt        # bibliotecas necessárias
-├── screenshot.png          # imagem usada neste README
 └── .streamlit/config.toml  # cores e fontes do painel
 ```
 
